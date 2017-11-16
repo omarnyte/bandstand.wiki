@@ -1,2 +1,45 @@
-Create a basic illustration of your state shape. Think about what information you need to store for your app to work, and how best to organize it to minimize duplication and maximize ease of access.
+```{
+  entities: {
+    fans: {
+      1: {
+        id: 1,
+        username: "omarnyte"
+        album_collection: [1],
+        followed_bands: [1]
+      }
+    }
+    bands: {
+      1: {
+        id: 1,
+        name: "Rue Bee"
+        location: "San Francisco, CA"
+        description: "Ruevulutionarily hip."
+        followers: 3427
+      }
+    }
+    albums: {
+      1: {
+        id: 1,
+        band: 1,
+        name: "Open See",
+        description: "Rue Bee's debut album",
+        price: "$10"
+        supporters: [1]
+        likes: 723
+      }
+    }
+  }
 
+  ui: {
+    loading: true/false
+  }
+
+  errors: {
+    login: ["Incorrect username and/or password"],
+  }
+
+  session: {
+    id: 1337
+    username: "omarnyte"
+  }
+}```
