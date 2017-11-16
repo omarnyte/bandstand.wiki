@@ -1,31 +1,31 @@
-**General**
+## General
 * App 
 * * NavBar 
 * * MainPage 
 * * Footer
 
-**Landing Page**
+## Landing Page
 * NewsContainer 
 * * NewsIndex 
 * * * NewsItem
 
-**Session Form**
+## Session Form
 * SessionFormContainer 
 * * SessionForm
 
-** Profile **
+## Profile
 * AccountDetailContainer
 * FollowingContainer 
 * * ArtistIndex
 * * * ArtistItem
 
-** Artist Site **
+## Artist Site
 * ArtistSiteContainer 
 * * AlbumIndex 
 * * * AlbumItem 
 * * ArtistBio
 
-** Album Site ** 
+## Album Site
 * AlbumContainer 
 * * TracksIndex 
 * * * TracksItem 
