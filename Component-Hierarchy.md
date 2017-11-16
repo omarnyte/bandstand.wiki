@@ -1,7 +1,39 @@
-In conjunction with the wireframes, diagram a tree indicating your application's overall component structure.
+**General**
+* App 
+* * NavBar 
+* * MainPage 
+* * Footer
 
-Discuss how you will nest your components. If components will need containers, indicate what state and dispatch props they will need. For presentational components, discuss what props and state they will need.
+**Landing Page**
+* NewsContainer 
+* * NewsIndex 
+* * * NewsItem
 
-Map out your React Routes with their respective components and paths.
+**Session Form**
+* SessionFormContainer 
+* * SessionForm
 
-See the sample for an example of this.
+** Profile **
+* AccountDetailContainer
+* FollowingContainer 
+* * ArtistIndex
+* * * ArtistItem
+
+** Artist Site **
+* ArtistSiteContainer 
+* * AlbumIndex 
+* * * AlbumItem 
+* * ArtistBio
+
+** Album Site ** 
+* AlbumContainer 
+* * TracksIndex 
+* * * TracksItem 
+* * AlbumCover
+* * TagsIndex 
+* * * TagsItem
+
+
+
+
+
