@@ -22,6 +22,7 @@
         id: 1,
         band: 1,
         name: "Open See",
+        tracklist: [1, 2, 3]
         description: "Rue Bee's debut album",
         price: "$10"
         supporters: [1]
@@ -29,6 +30,13 @@
       }
     }
   }
+  1: { 
+    id: 1,
+    album_id: 1, 
+    band_id: 1,
+    name: "Song One",
+    length: "2:23"
+    }
 
   ui: {
     loading: true/false
