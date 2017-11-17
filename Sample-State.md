@@ -20,7 +20,7 @@
     albums: {
       1: {
         id: 1,
-        band: 1,
+        band_id: 1,
         name: "Xtend",
         tracklist: [1, 2, 3]
         description: "",
@@ -30,13 +30,13 @@
       }
       2: {
         id: 2, 
-        band: 2, 
+        band_id: 2, 
         name: "In the Aeroplane Over the C", 
-                tracklist: [1, 2, 3]
-                description: "",
-                price: "$15"
-                supporters: [1]
-                likes: 324
+        tracklist: [1, 2, 3]
+        description: "",
+        price: "$15"
+        supporters: [1]
+        likes: 324
       }
     }
   }
@@ -61,5 +61,6 @@
   session: {
     id: 1337
     username: "omarnyte"
+    email: "omarnyte@gmail.com"
   }
 }```
