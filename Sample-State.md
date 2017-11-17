@@ -12,7 +12,7 @@
       1: {
         id: 1,
         name: "Perl Jam"
-        location: "San Francisco, CA"
+        location: "Seattle, Washington"
         description: "Grunge."
         followers: 3427
       }
