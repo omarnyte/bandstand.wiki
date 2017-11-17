@@ -28,6 +28,16 @@
         supporters: [1]
         likes: 723
       }
+      2: {
+        id: 2, 
+        band: 2, 
+        name: "In the Aeroplane Over the C", 
+                tracklist: [1, 2, 3]
+                description: "",
+                price: "$15"
+                supporters: [1]
+                likes: 324
+      }
     }
   }
   songs: {
