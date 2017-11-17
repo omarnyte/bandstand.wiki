@@ -11,9 +11,9 @@
     bands: {
       1: {
         id: 1,
-        name: "Rue Bee"
+        name: "Perl Jam"
         location: "San Francisco, CA"
-        description: "Ruevulutionarily hip."
+        description: "Grunge."
         followers: 3427
       }
     }
@@ -21,29 +21,31 @@
       1: {
         id: 1,
         band: 1,
-        name: "Open See",
+        name: "Xtend",
         tracklist: [1, 2, 3]
-        description: "Rue Bee's debut album",
+        description: "",
         price: "$10"
         supporters: [1]
         likes: 723
       }
     }
   }
-  1: { 
-    id: 1,
-    album_id: 1, 
-    band_id: 1,
-    name: "Song One",
-    length: "2:23"
+  songs: {
+    1: { 
+      id: 1,
+      album_id: 1, 
+      band_id: 1,
+      name: "Even Overflow",
+      length: "2:23"
     }
+  }
 
   ui: {
     loading: true/false
   }
 
   errors: {
-    login: ["Incorrect username and/or password"],
+    login: ["Incorrect username and/or password"]
   }
 
   session: {
