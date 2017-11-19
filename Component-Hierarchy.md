@@ -25,10 +25,8 @@
       * `AlbumIndexItem`  
 
 ## `Session`
-* SessionFormContainer 
-  * SessionForm
-
-
+* `SessionFormContainer`
+  * `SessionForm`
 
 ## Profile
 * AccountDetailContainer
@@ -37,21 +35,19 @@
 * * ArtistIndex
 * * * ArtistItem
 
-## Artist Site
-* ArtistSiteContainer 
-  * AlbumIndexContainer  
-    * AlbumIndexItem 
-* ArtistBioContainer 
-  * ArtistBio 
-* SimpleFooter
+## `Artist Site`
+* `ArtistSiteContainer`
+  * `AlbumIndexContainer`  
+    * `AlbumIndexItem` 
+* `ArtistBioContainer` 
+  * `ArtistBio` 
+* `SimpleFooter`
 
-## Album Site
-* AlbumContainer 
-* * TracksIndex 
-* * * TracksItem 
-* * AlbumCover
-* * TagsIndex 
-* * * TagsItem
+## `Album Site`
+* `AlbumSiteContainer` 
+  * `SongIndexContainer`
+    * `SongIndex` 
+      * `SongIndexItem`
 
 ## Discover 
 * TagsContainer 
