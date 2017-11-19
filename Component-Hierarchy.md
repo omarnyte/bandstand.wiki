@@ -1,14 +1,28 @@
 ## General
 * Root 
-* * `App` 
-* * * `NavBar` 
-* * * `MainPage` 
-* * * `Footer`
+  * `App` 
+    * `NavBar` 
+    * `MainPage` 
+    * `Footer`
 
-## Landing Page
-* NewsContainer 
-* * NewsIndex 
-* * * NewsItem
+## NavBar 
+* NavBarContainer 
+  * SearchBarContainer 
+
+## Footer 
+* FooterContainer 
+  * LinksIndexContainer 
+    * LinksIndexItem
+  
+
+## Landing Page  
+* AlbumSpotlightContainer 
+  * AlbumSpotlightIndex
+  * AlbumSpotlightItem
+* SellingRightNowContainer 
+  * AlbumIndexContainer 
+    * AlbumIndex 
+      * AlbumIndexItem  
 
 ## Session
 * SessionFormContainer 
