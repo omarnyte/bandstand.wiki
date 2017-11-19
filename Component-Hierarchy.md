@@ -5,14 +5,17 @@
     * `MainPage` 
     * `Footer`
 
+
 ## `NavBar` 
 * `NavBarContainer` 
   * `SearchBarContainer`
 
+
 ## `Footer`
 * `FooterContainer`
-  * `LinksIndexContainer` 
-    * `LinksIndexItem`
+  * `LinkIndexContainer` 
+    * `LinkIndexItem`
+
 
 ## `Landing Page`  
 * `AlbumSpotlightContainer`
@@ -24,30 +27,18 @@
     * `AlbumIndex` 
       * `AlbumIndexItem`  
 
+
 ## `Session`
 * `SessionFormContainer`
   * `SessionForm`
 
-## Profile
-* AccountDetailContainer
-
-* FollowingContainer 
-* * ArtistIndex
-* * * ArtistItem
-
-## `Artist Site`
-* `ArtistSiteContainer`
-  * `AlbumIndexContainer`  
-    * `AlbumIndexItem` 
-* `ArtistBioContainer` 
-  * `ArtistBio` 
-* `SimpleFooter`
 
 ## `Album Site`
 * `AlbumSiteContainer` 
   * `SongIndexContainer`
     * `SongIndex` 
       * `SongIndexItem`
+
 
 ## Discover 
 * TagsContainer 
@@ -57,6 +48,23 @@
 * MusicPlayerContainer 
 * * MusicPlayer 
 
+
+# Bonus Components 
+
+## `Artist Site`
+* `ArtistSiteContainer`
+  * `AlbumIndexContainer`  
+    * `AlbumIndexItem` 
+* `ArtistBioContainer` 
+  * `ArtistBio` 
+* `SimpleFooter`
+
+
+## `Profile`
+* `ProfileContainer` 
+  * `FollowingContainer` 
+    * `BandsIndex`
+      * `BandIndexItem`
 
 
 
