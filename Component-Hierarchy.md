@@ -18,7 +18,8 @@
 ## Landing Page  
 * AlbumSpotlightContainer 
   * AlbumSpotlightIndex
-  * AlbumSpotlightItem
+    * AlbumSpotlightItem
+
 * SellingRightNowContainer 
   * AlbumIndexContainer 
     * AlbumIndex 
@@ -30,6 +31,7 @@
 
 ## Profile
 * AccountDetailContainer
+
 * FollowingContainer 
 * * ArtistIndex
 * * * ArtistItem
