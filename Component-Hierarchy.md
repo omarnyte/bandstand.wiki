@@ -40,13 +40,13 @@
       * `SongIndexItem`
 
 
-## Discover 
-* TagsContainer 
-* * Tags 
-* AlbumsContainer 
-* * Albums
-* MusicPlayerContainer 
-* * MusicPlayer 
+## `Discover`
+* `TagsContainer` 
+  * `Tags`
+* `AlbumsContainer` 
+  * `Albums`
+* `MusicPlayerContainer`
+  * `MusicPlayer`
 
 
 # Bonus Components 
