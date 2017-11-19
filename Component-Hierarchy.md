@@ -1,15 +1,16 @@
 ## General
-* App 
-* * NavBar 
-* * MainPage 
-* * Footer
+* Root 
+* * `App` 
+* * * `NavBar` 
+* * * `MainPage` 
+* * * `Footer`
 
 ## Landing Page
 * NewsContainer 
 * * NewsIndex 
 * * * NewsItem
 
-## Session Form
+## Session
 * SessionFormContainer 
 * * SessionForm
 
@@ -32,6 +33,14 @@
 * * AlbumCover
 * * TagsIndex 
 * * * TagsItem
+
+## Discover 
+* TagsContainer 
+* * Tags 
+* AlbumsContainer 
+* * Albums
+* MusicPlayerContainer 
+* * MusicPlayer 
 
 
 
