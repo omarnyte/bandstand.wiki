@@ -14,19 +14,21 @@
   * `LinksIndexContainer` 
     * `LinksIndexItem`
 
-## Landing Page  
-* AlbumSpotlightContainer 
-  * AlbumSpotlightIndex
-    * AlbumSpotlightItem
+## `Landing Page`  
+* `AlbumSpotlightContainer`
+  * `AlbumSpotlightIndex`
+    * `AlbumSpotlightItem`
 
 * `SellingRightNowContainer` 
   * `AlbumIndexContainer` 
     * `AlbumIndex` 
       * `AlbumIndexItem`  
 
-## Session
+## `Session`
 * SessionFormContainer 
-* * SessionForm
+  * SessionForm
+
+
 
 ## Profile
 * AccountDetailContainer
@@ -37,9 +39,11 @@
 
 ## Artist Site
 * ArtistSiteContainer 
-* * AlbumIndex 
-* * * AlbumItem 
-* * ArtistBio
+  * AlbumIndexContainer  
+    * AlbumIndexItem 
+* ArtistBioContainer 
+  * ArtistBio 
+* SimpleFooter
 
 ## Album Site
 * AlbumContainer 
