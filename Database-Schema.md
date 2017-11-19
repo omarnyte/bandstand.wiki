@@ -9,3 +9,26 @@
 | created_at    | datetime      | not null              |
 | updated_at    | datetime      | not null              |  
 
+## albums 
+| column name   | data type     | details               |
+| ------------- |:-------------:| --------------------: |
+| id            | integer       | not null, primary key |
+| band_id       | integer       | not null              |
+| name          | string        | not null              |
+| description   | text          | not null              |
+| created_at    | datetime      | not null              |
+| updated_at    | datetime      | not null              |  
+
+## songs 
+| column name   | data type     | details               |
+| ------------- |:-------------:| --------------------: |
+| id            | integer       | not null, primary key |
+| album_id      | integer       | not null              |
+| name          | string        | not null              |
+| duration      | integer       | not null              | 
+| description   | text          | not null              |
+| created_at    | datetime      | not null              |
+| updated_at    | datetime      | not null              |  
+
+
+
