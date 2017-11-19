@@ -5,25 +5,24 @@
     * `MainPage` 
     * `Footer`
 
-## NavBar 
-* NavBarContainer 
-  * SearchBarContainer 
+## `NavBar` 
+* `NavBarContainer` 
+  * `SearchBarContainer`
 
-## Footer 
-* FooterContainer 
-  * LinksIndexContainer 
-    * LinksIndexItem
-  
+## `Footer`
+* `FooterContainer`
+  * `LinksIndexContainer` 
+    * `LinksIndexItem`
 
 ## Landing Page  
 * AlbumSpotlightContainer 
   * AlbumSpotlightIndex
     * AlbumSpotlightItem
 
-* SellingRightNowContainer 
-  * AlbumIndexContainer 
-    * AlbumIndex 
-      * AlbumIndexItem  
+* `SellingRightNowContainer` 
+  * `AlbumIndexContainer` 
+    * `AlbumIndex` 
+      * `AlbumIndexItem`  
 
 ## Session
 * SessionFormContainer 
