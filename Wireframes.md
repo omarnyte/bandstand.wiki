@@ -1,5 +1,6 @@
-Annotate your wireframes. Which React component corresponds to each element? Keep grids in mind while roughly drafting your layout.
+# Artist Page 
+![Artist Page](https://github.com/omarnyte/bandstand/blob/master/Wire%20Frames/Artist%20Page.jpeg)
 
-Each wireframe should be a basic representation of the layout and information presented in a view. Since you will certainly use nested React components, clearly indicate the hierarchy in your wireframes. We should be able to see every view of your website using your wireframes, and how each view is reached.
+# Album Page
+![Album Page](https://github.com/omarnyte/bandstand/blob/master/Wire%20Frames/Album%20Page.jpeg)
 
-NB: Your wireframes will be viewed not only by yourself and the App Academy staff, but potentially future employers. If you are going to use pen and paper, it should look great. Otherwise, we recommend draw.io.
