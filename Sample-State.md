@@ -97,7 +97,7 @@
       duration: "2:23"
     }
   }
-
+  }
   ui: {
     loading: true/false
   }
