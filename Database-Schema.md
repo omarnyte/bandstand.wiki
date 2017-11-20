@@ -11,7 +11,7 @@
 
 ## albums 
 | column name   | data type     | details               |
-| ------------- |:-------------:| --------------------: |
+| ------------- |:-------------:| :-------------------- |
 | id            | integer       | not null, primary key |
 | band_id       | integer       | not null, indexed     |
 | name          | string        | not null              |
@@ -21,7 +21,7 @@
 
 ## songs 
 | column name   | data type     | details                            |
-| ------------- |:-------------:| ---------------------------------: |
+| ------------- |:-------------:| :--------------------------------- |
 | id            | integer       | not null, primary key              |
 | album_id      | integer       | not null, indexed, foreign key     |
 | name          | string        | not null                           |
@@ -32,7 +32,7 @@
 
 ## tags 
 | column name   | data type     | details                       | 
-| ------------- |:-------------:| ----------------------------: |
+| ------------- |:-------------:| :---------------------------- |
 | id            | integer       | not null, primary key         |
 | tag_name      | string        | not null, unique              |
 | description   | text          | not null                      |
@@ -41,7 +41,7 @@
 
 ## album_tags
 | column name   | data type     | details                                     |
-| ------------- |:-------------:| ------------------------------------------: |
+| ------------- |:-------------:| :------------------------------------------ |
 | id            | integer       | not null, primary key                       |
 | album_id      | integer       | not null, indexed, foreign key              |
 | tag_id        | integer       | not null, indexed, foreign key              |
