@@ -1,3 +1,14 @@
+## fans 
+| column name     | data type     | details                      |
+| --------------- |:-------------:| :--------------------------- |
+| id              | integer       | not null, primary key        |
+| usernname       | string        | not null, indexed, unique    |
+| email           | string        | not null, indexed, unique    |
+| password_digest | string        | not null                     |
+| session_token   | string        | not null                     |
+| created_at      | datetime      | not null                     |
+| updated_at      | datetime      | not null                     | 
+
 ## bands 
 | column name   | data type     | details               |
 | ------------- |:-------------:| :-------------------- |
@@ -31,13 +42,13 @@
 | updated_at    | datetime      | not null                           |  
 
 ## tags 
-| column name   | data type     | details                       | 
-| ------------- |:-------------:| :---------------------------- |
-| id            | integer       | not null, primary key         |
-| tag_name      | string        | not null, unique              |
-| description   | text          | not null                      |
-| created_at    | datetime      | not null                      |
-| updated_at    | datetime      | not null                      |  
+| column name   | data type     | details                  | 
+| ------------- |:-------------:| :----------------------- |
+| id            | integer       | not null, primary key    |
+| tag_name      | string        | not null, unique         |
+| description   | text          | not null                 |
+| created_at    | datetime      | not null                 |
+| updated_at    | datetime      | not null                 |  
 
 ## album_tags
 | column name   | data type     | details                                     |
