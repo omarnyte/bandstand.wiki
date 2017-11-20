@@ -6,7 +6,7 @@ Note: Bandcamp has one page to display all of a band's albums (the artist page) 
 ## Album/Bands Search 
 
 ## Songs and Albums CRUD 
-* Including donwnloading songs
+* Including downloading songs
 
 ## **Bonus:** Tags for Albums 
 
