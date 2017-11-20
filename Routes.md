@@ -5,6 +5,7 @@
 * `/signup`
 * `/band/:band_id` - band page 
 * `/album/:album_id` - album page 
+* `/discover`
 
 ## API Endpoints 
 ### `fans` 
