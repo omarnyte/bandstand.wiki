@@ -39,3 +39,12 @@
 | created_at    | datetime      | not null              |
 | updated_at    | datetime      | not null              |  
 
+## tag_relationships
+| column name   | data type     | details               |
+| ------------- |:-------------:| --------------------: |
+| id            | integer       | not null, primary key |
+| band_id       | integer       | not null              |
+| description   | text          | not null              |
+| created_at    | datetime      | not null              |
+| updated_at    | datetime      | not null              |  
+
