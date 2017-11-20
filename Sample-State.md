@@ -13,8 +13,15 @@
         id: 1,
         name: "Perl Jam"
         location: "Seattle, Washington"
-        description: "Classic grunge."
+        description: "Classic grunge band from the northwest."
         followers_count: 3427
+      }
+      2: {
+        id: 2,
+        name: "Lana Dell Rey"
+        location: "New York, New York"
+        description: "Sublime vocals."
+        followers_count: 7855
       }
     }
     albums: {
@@ -31,7 +38,7 @@
       }
       2: {
         id: 2, 
-        band_id: 2, 
+        band_id: 3, 
         name: "In the Aeroplane Over the C", 
         tracklist: [1, 2, 3]
         description: "",
