@@ -65,6 +65,17 @@
         supporters: [1]
         likes: 923
       }
+    4: {
+      id: 4, 
+      band_id: 4, 
+      name: "Push and Pop", 
+      tracklist: [15, 16, 17, 18]
+      description: "Lorem ipsum.",
+      price: "$5",
+      tags: [3],
+      supporters: [1],
+      likes: 2699
+      }
     }
     tags: {
       3: {
