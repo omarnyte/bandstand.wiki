@@ -3,7 +3,7 @@
     fans: {
       1: {
         id: 1,
-        username: "omarnyte"
+        username: "omarnyte",
         album_collection: [1],
         followed_bands: [1]
       }
@@ -87,7 +87,6 @@
         tag_name: "grunge"
       }
     }
-  }
   songs: {
     1: { 
       id: 1,
