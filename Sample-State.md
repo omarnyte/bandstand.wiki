@@ -13,8 +13,8 @@
         id: 1,
         name: "Perl Jam"
         location: "Seattle, Washington"
-        description: "Grunge."
-        followers: 3427
+        description: "Classic grunge."
+        followers_count: 3427
       }
     }
     albums: {
@@ -22,10 +22,11 @@
         id: 1,
         band_id: 1,
         name: "Xtend",
-        tracklist: [1, 2, 3]
+        tracklist: [3]
         description: "",
         price: "$10"
-        supporters: [1]
+        supporters: [1],
+        tags: [3],
         likes: 723
       }
       2: {
@@ -35,8 +36,15 @@
         tracklist: [1, 2, 3]
         description: "",
         price: "$15"
+        tags: [3]
         supporters: [1]
         likes: 324
+      }
+    }
+    tags: {
+      3: {
+        id: 3
+        tag_name: "rock"
       }
     }
   }
@@ -46,7 +54,8 @@
       album_id: 1, 
       band_id: 1,
       name: "Even Overflow",
-      length: "2:23"
+      track_number: 2
+      duration: "2:23"
     }
   }
 
