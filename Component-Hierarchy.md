@@ -41,12 +41,16 @@
 
 
 ## `Discover`
-* `TagsContainer` 
-  * `Tags`
+* `TagsIndexContainer` 
+  * `TagIndex`
+    * `TagIndexItem`
 * `AlbumsContainer` 
-  * `Albums`
+  * `AlbumIndex`
+    * `AlbumIndexItem`
 * `MusicPlayerContainer`
   * `MusicPlayer`
+  * SongBioContainer
+    * SongBio
 
 
 # Bonus Components 
