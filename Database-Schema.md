@@ -27,6 +27,7 @@
 | band_id       | integer       | not null, indexed     |
 | name          | string        | not null              |
 | description   | text          | not null              |
+| price         | integer       | not null              | 
 | created_at    | datetime      | not null              |
 | updated_at    | datetime      | not null              |  
 
@@ -58,5 +59,16 @@
 | tag_id        | integer       | not null, indexed, foreign key              |
 | description   | text          | not null                                    |
 | created_at    | datetime      | not null                                    |
+| updated_at    | datetime      | not null                                    |
+
+## supporters 
+| column name   | data type     | details                                     |
+| ------------- |:-------------:| :------------------------------------------ |
+| id            | integer       | not null, primary key                       |
+| fan_id        | integer       | not null, indexed, foreign key              |
+| album_id      | integer       | not null, indexed, foreign key              |
+| description   | text          | not null                                    |
+| created_at    | datetime      | not null                                    |
 | updated_at    | datetime      | not null                                    |  
+  
 
