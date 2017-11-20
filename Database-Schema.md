@@ -1,6 +1,6 @@
+## fans 
 Note: Bandcamp distinguishes between fans, bands, and labels. Only bands can upload music. For simplicity does it make more sense to make everyone a band to eliminate the restrictions on uploading? 
 
-## fans 
 | column name     | data type     | details                      |
 | --------------- |:-------------:| :--------------------------- |
 | id              | integer       | not null, primary key        |
