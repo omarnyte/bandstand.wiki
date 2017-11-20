@@ -30,5 +30,12 @@
 | created_at    | datetime      | not null              |
 | updated_at    | datetime      | not null              |  
 
-
+## tags 
+| column name   | data type     | details               |
+| ------------- |:-------------:| --------------------: |
+| id            | integer       | not null, primary key |
+| tag_name      | string        | not null              |
+| description   | text          | not null              |
+| created_at    | datetime      | not null              |
+| updated_at    | datetime      | not null              |  
 
