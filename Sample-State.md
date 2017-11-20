@@ -37,7 +37,7 @@
         band_id: 1,
         name: "Xtend",
         tracklist: [3]
-        description: "",
+        description: "Lorem impsum.",
         price: "$10"
         supporters: [1],
         tags: [3, 5],
@@ -48,7 +48,7 @@
         band_id: 5, 
         name: "In the Aeroplane Over the C", 
         tracklist: [7, 8, 9, 10]
-        description: "",
+        description: "Lorem ipsum.",
         price: "$15"
         tags: [3]
         supporters: [1]
@@ -59,7 +59,7 @@
         band_id: 3, 
         name: "Nodes and Keys", 
         tracklist: []
-        description: "Lorem ipsum",
+        description: "Lorem ipsum.",
         price: "$10"
         tags: [3]
         supporters: [1]
