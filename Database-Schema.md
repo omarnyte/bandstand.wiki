@@ -1,6 +1,6 @@
 ## bands 
 | column name   | data type     | details               |
-| ------------- |:-------------:| --------------------: |
+| ------------- |:-------------:| :-------------------- |
 | id            | integer       | not null, primary key |
 | name          | string        | not null              |
 | location      | string        | not null              |
