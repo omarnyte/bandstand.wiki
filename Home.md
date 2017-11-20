@@ -7,7 +7,7 @@ Welcome to the bandstand wiki!
 + [Component Hierarchy](component-hierarchy)
 + [Sample State](sample-state)
 + [Routes](routes)
-+ [Schema](schema)
++ [Database Schema](database-schema)
 
 
 
