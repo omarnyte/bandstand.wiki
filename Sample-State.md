@@ -23,6 +23,13 @@
         description: "Sublime vocals."
         followers_count: 7855
       }
+      3: {
+        id: 3,
+        name: "Death Cab for Queuetie"
+        location: "Bellingham, Washington"
+        description: "And indie rock band with all of the feels."
+        followers_count: 32521
+      }
     }
     albums: {
       1: {
@@ -38,14 +45,25 @@
       }
       2: {
         id: 2, 
-        band_id: 3, 
+        band_id: 5, 
         name: "In the Aeroplane Over the C", 
-        tracklist: [1, 2, 3]
+        tracklist: [7, 8, 9, 10]
         description: "",
         price: "$15"
         tags: [3]
         supporters: [1]
         likes: 324
+      }
+      3: {
+        id: 3, 
+        band_id: 3, 
+        name: "Nodes and Keys", 
+        tracklist: []
+        description: "Lorem ipsum",
+        price: "$10"
+        tags: [3]
+        supporters: [1]
+        likes: 923
       }
     }
     tags: {
