@@ -3,10 +3,10 @@ Note: Bandcamp has one page to display all of a band's albums (the artist page) 
 
 ## Song player 
 
-## Search 
+## Album/Bands Search 
 
-## Upload/download songs 
+## Upload/download Songs & Albums
 
-## **Bonus:** Purchase songs 
+## **Bonus:** Tags for Albums 
 
 ## **Bonus:** Follows 
