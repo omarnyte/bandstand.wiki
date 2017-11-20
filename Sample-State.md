@@ -86,18 +86,18 @@
         id: 5
         tag_name: "grunge"
       }
-    }
-  songs: {
-    1: { 
-      id: 1,
-      album_id: 1, 
-      band_id: 1,
-      name: "Even Overflow",
-      track_number: 2
-      duration: "2:23"
+    songs: {
+      1: { 
+        id: 1,
+        album_id: 1, 
+        band_id: 1,
+        name: "Even Overflow",
+        track_number: 2
+        duration: "2:23"
+      }
     }
   }
-  }
+
   ui: {
     loading: true/false
   }
