@@ -26,7 +26,7 @@
         description: "",
         price: "$10"
         supporters: [1],
-        tags: [3],
+        tags: [3, 5],
         likes: 723
       }
       2: {
@@ -45,6 +45,10 @@
       3: {
         id: 3
         tag_name: "rock"
+      }
+      5: {
+        id: 5
+        tag_name: "grunge"
       }
     }
   }
