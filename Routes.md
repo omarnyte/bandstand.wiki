@@ -26,5 +26,3 @@
 
 ### `songs` 
 * POST `api/songs` - uploads a new song
-
-### SearchController
