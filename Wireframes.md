@@ -4,7 +4,6 @@
 ![Session Page - Sign In](https://github.com/omarnyte/bandstand/blob/master/Wire%20Frames/Session%20Page%20(Sign%20In).jpeg)
 
 # Session Page - Sign Up 
-Note: Bandcamp has a modal for signing up but a separate page for logging in. Is it advisable to replicate the two?
 ![Session Page - Sign Up](https://github.com/omarnyte/bandstand/blob/master/Wire%20Frames/Session%20Page%20(Sign%20Up).jpeg)
 
 # Artist Page 
