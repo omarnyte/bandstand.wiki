@@ -16,8 +16,8 @@
 ### `search`
 * GET `api/search` - returns albums, bands, and songs based on user input 
 
-### `bands` 
-* `GET api/bands/:band_id` - returns information (including albums) about a single band
+### `users` 
+* `GET api/users/:user_id` - returns information (including albums) about a single band
 
 ### `albums` 
 * GET `api/albums` - returns all albums for a given band to render on the artist page 
