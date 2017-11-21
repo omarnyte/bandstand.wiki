@@ -1,14 +1,15 @@
-## bands 
-| column name   | data type     | details                      |
-| ------------- |:-------------:| :--------------------------- |
-| id            | integer       | not null, primary key        |     
-| usernname     | string        | not null, indexed, unique    |
-| email         | string        | not null, indexed, unique    |
-| band_name     | string        | not null                     |
-| location      | string        | not null                     |
-| description   | string        | not null                     |
-| created_at    | datetime      | not null                     |
-| updated_at    | datetime      | not null                     |  
+## users 
+| column name     | data type     | details                      |
+| --------------- |:-------------:| :--------------------------- |
+| id              | integer       | not null, primary key        |     
+| usernname       | string        | not null, indexed, unique    |
+| password_digest | string 
+| email           | string        | not null, indexed, unique    |
+| band_name       | string        | not null                     |
+| location        | string        | not null                     |
+| description     | string        | not null                     |
+| created_at      | datetime      | not null                     |
+| updated_at      | datetime      | not null                     |  
 
 ## albums 
 | column name   | data type     | details               |
