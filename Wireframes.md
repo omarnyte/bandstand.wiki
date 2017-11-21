@@ -13,6 +13,9 @@ Note: Bandcamp has a modal for signing up but a separate page for logging in. Is
 # Album Page
 ![Album Page](https://github.com/omarnyte/bandstand/blob/master/app/assets/images/bandstand.jpg)
 
+# Album Upload 
+![Album Upload Page](https://github.com/omarnyte/bandstand/blob/master/app/assets/images/Album%20Upload%20Wireframe)
+
 # Discover Page 
 ![Discover Page](https://github.com/omarnyte/bandstand/blob/master/Wire%20Frames/Discover%20Page.jpeg)
 
