@@ -8,8 +8,7 @@
 
 ## `NavBar` 
 * `NavBarContainer` 
-  * `SearchBarContainer`
-    * `SearchBar`
+  * `SearchBar`
 
 
 ## `Footer`
@@ -35,7 +34,7 @@
 
 ## `Artist Site`
 * `ArtistSiteContainer`
-  * `AlbumIndexContainer`  
+  * `AlbumIndex`  
     * `AlbumIndexItem` 
 * `ArtistBioContainer` 
   * `ArtistBio` 
@@ -44,14 +43,13 @@
 
 ## `Album Site`
 * `AlbumSiteContainer` 
-  * `SongIndexContainer`
-    * `SongIndex` 
-      * `SongIndexItem`
+  * `SongIndex`
+    * `SongIndexItem` 
 
 ## `Album Upload`
 * `AlbumUploadContainer`
-* AlbumUpload
-
+  * AlbumInfoDisplay 
+  * InputForms
 
 # Bonus Components 
 ## `Discover`
@@ -69,8 +67,8 @@
 
 ## `Profile`
 * `ProfileContainer` 
-  * `FollowingContainer` 
-    * `BandsIndex`
+  * `Following` 
+    * `BandIndex`
       * `BandIndexItem`
 
 
