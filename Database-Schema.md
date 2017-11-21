@@ -4,23 +4,23 @@ Note: Bandcamp distinguishes between fans, bands, and labels. Only bands can upl
 | column name     | data type     | details                      |
 | --------------- |:-------------:| :--------------------------- |
 | id              | integer       | not null, primary key        |
-| usernname       | string        | not null, indexed, unique    |
-| email           | string        | not null, indexed, unique    |
+
 | password_digest | string        | not null                     |
 | session_token   | string        | not null                     |
 | created_at      | datetime      | not null                     |
 | updated_at      | datetime      | not null                     | 
 
 ## bands 
-| column name   | data type     | details               |
-| ------------- |:-------------:| :-------------------- |
-| id            | integer       | not null, primary key |
-| name          | string        | not null              |
-| location      | string        | not null              |
-| description   | string        | not null              |
-| followers     | integer       | not null              | 
-| created_at    | datetime      | not null              |
-| updated_at    | datetime      | not null              |  
+| column name   | data type     | details                      |
+| ------------- |:-------------:| :--------------------------- |
+| id            | integer       | not null, primary key        |     
+| usernname     | string        | not null, indexed, unique    |
+| email         | string        | not null, indexed, unique    |
+| band_name     | string        | not null                     |
+| location      | string        | not null                     |
+| description   | string        | not null                     |
+| created_at    | datetime      | not null                     |
+| updated_at    | datetime      | not null                     |  
 
 ## albums 
 | column name   | data type     | details               |
@@ -29,7 +29,6 @@ Note: Bandcamp distinguishes between fans, bands, and labels. Only bands can upl
 | band_id       | integer       | not null, indexed     |
 | name          | string        | not null              |
 | description   | text          | not null              |
-| price         | integer       | not null              | 
 | created_at    | datetime      | not null              |
 | updated_at    | datetime      | not null              |  
 
