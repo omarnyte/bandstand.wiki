@@ -3,7 +3,8 @@
 | --------------- |:-------------:| :--------------------------- |
 | id              | integer       | not null, primary key        |     
 | usernname       | string        | not null, indexed, unique    |
-| password_digest | string 
+| password_digest | string        | not null                     |
+| session_token   | string        | not null, unique 
 | email           | string        | not null, indexed, unique    |
 | band_name       | string        | not null                     |
 | location        | string        | not null                     |
