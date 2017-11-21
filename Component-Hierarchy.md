@@ -9,6 +9,7 @@
 ## `NavBar` 
 * `NavBarContainer` 
   * `SearchBarContainer`
+    * `SearchBar`
 
 
 ## `Footer`
