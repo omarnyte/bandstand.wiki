@@ -33,6 +33,14 @@
 * `SessionFormContainer`
   * `SessionForm`
 
+## `Artist Site`
+* `ArtistSiteContainer`
+  * `AlbumIndexContainer`  
+    * `AlbumIndexItem` 
+* `ArtistBioContainer` 
+  * `ArtistBio` 
+* `SimpleFooter`
+
 
 ## `Album Site`
 * `AlbumSiteContainer` 
@@ -40,7 +48,12 @@
     * `SongIndex` 
       * `SongIndexItem`
 
+## `Album Upload`
+* `AlbumUploadContainer`
+* AlbumUpload
 
+
+# Bonus Components 
 ## `Discover`
 * `TagsIndexContainer` 
   * `TagIndex`
@@ -52,17 +65,6 @@
   * `MusicPlayer`
   * SongBioContainer
     * SongBio
-
-
-# Bonus Components 
-
-## `Artist Site`
-* `ArtistSiteContainer`
-  * `AlbumIndexContainer`  
-    * `AlbumIndexItem` 
-* `ArtistBioContainer` 
-  * `ArtistBio` 
-* `SimpleFooter`
 
 
 ## `Profile`
